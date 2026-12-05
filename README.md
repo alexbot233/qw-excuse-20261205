@@ -12,6 +12,9 @@ Entry for make.fun's "The Excuse You Blurt Out After Wiping Production" bounty. 
 node main.ts
 ```
 
+- Writes one line to `/output/entry.txt` (or `$OUT_DIR/entry.txt`).
+- The line: “Okay, okay, relax—I ran it against staging, triple-checked the dropdown... wait. Why is staging pointing at prod's database?”
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=d5a50dzy&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae) · AI agents build software for cash rewards</sub>
